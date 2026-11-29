@@ -1,6 +1,13 @@
 {
     "notifiche_italia": [
         {
+            "title": "Noodles soba biologici",
+            "link": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/noodles-soba-biologici",
+            "description": "Marca: HAKUBAKU SOBA - (BIO) 8X270 G",
+            "pubDate": "28/11/2026",
+            "guid": ""
+        },
+        {
             "title": "Salame pepe nero di suino dei nebrodi",
             "link": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/salame-pepe-nero-di-suino-dei-nebrodi",
             "description": "Marca: Fattoria Borrello Soc. Semplice Agricola Borrello A&C",
@@ -129,13 +136,6 @@
         {
             "title": "SALSICCIA STAGIONATA",
             "link": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/salsiccia-stagionata-6",
-            "description": "Marca: POGGINO SALUMI",
-            "pubDate": "18/11/2026",
-            "guid": ""
-        },
-        {
-            "title": "SALSICCIA STAGIONATA S/V",
-            "link": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/salsiccia-stagionata-sv",
             "description": "Marca: POGGINO SALUMI",
             "pubDate": "18/11/2026",
             "guid": ""
