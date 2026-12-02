@@ -1,6 +1,20 @@
 {
     "notifiche_italia": [
         {
+            "title": "Salsiccia stagionata S/V",
+            "link": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/salsiccia-stagionata-sv-0",
+            "description": "Marca: Poggino Salumi",
+            "pubDate": "30/11/2026",
+            "guid": ""
+        },
+        {
+            "title": "Stick di salame dolce BIO",
+            "link": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/stick-di-salame-dolce-bio",
+            "description": "Marca: Querceta",
+            "pubDate": "30/11/2026",
+            "guid": ""
+        },
+        {
             "title": "Noodles soba biologici",
             "link": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/noodles-soba-biologici",
             "description": "Marca: HAKUBAKU SOBA - (BIO) 8X270 G",
@@ -124,20 +138,6 @@
             "link": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/gelatina-alla-frutta-200g-x-24",
             "description": "Marca: XI ZHI LANG",
             "pubDate": "19/11/2026",
-            "guid": ""
-        },
-        {
-            "title": "Revusco Salame del peccato",
-            "link": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/revusco-salame-del-peccato",
-            "description": "Marca: Salame Revusco",
-            "pubDate": "18/11/2026",
-            "guid": ""
-        },
-        {
-            "title": "SALSICCIA STAGIONATA",
-            "link": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/salsiccia-stagionata-6",
-            "description": "Marca: POGGINO SALUMI",
-            "pubDate": "18/11/2026",
             "guid": ""
         }
     ]
