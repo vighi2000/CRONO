@@ -1,6 +1,20 @@
 {
     "notifiche_italia": [
         {
+            "title": "BORRACCIA DI PLASTICA 500 ML",
+            "link": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/borraccia-di-plastica-500-ml",
+            "description": "Marca: RIFLE",
+            "pubDate": "03/12/2026",
+            "guid": ""
+        },
+        {
+            "title": "Zucchine, limone e menta confettura extra biologica",
+            "link": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/zucchine-limone-e-menta-confettura-extra-biologica",
+            "description": "Marca: Terra e Acqua Società Agricola Semplice",
+            "pubDate": "02/12/2026",
+            "guid": ""
+        },
+        {
             "title": "Salsiccia stagionata S/V",
             "link": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/salsiccia-stagionata-sv-0",
             "description": "Marca: Poggino Salumi",
@@ -123,20 +137,6 @@
             "title": "GELATINA AL GUSTO DI UVA VERDE E GUSTO DI PESCA",
             "link": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/gelatina-al-gusto-di-uva-verde-e-gusto-di-pesca",
             "description": "Marca: YANJINPUZ",
-            "pubDate": "19/11/2026",
-            "guid": ""
-        },
-        {
-            "title": "SALSICCIA VENE¿¿ X 4",
-            "link": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/salsiccia-vene-x-4",
-            "description": "Marca: SALUMIFICIO SANT'ORSO SRL",
-            "pubDate": "19/11/2026",
-            "guid": ""
-        },
-        {
-            "title": "GELATINA ALLA FRUTTA 200g x 24",
-            "link": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/gelatina-alla-frutta-200g-x-24",
-            "description": "Marca: XI ZHI LANG",
             "pubDate": "19/11/2026",
             "guid": ""
         }
