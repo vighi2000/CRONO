@@ -1,6 +1,55 @@
 {
     "notifiche_italia": [
         {
+            "title": "VITA GOOD",
+            "link": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/vita-good",
+            "description": "Marca: PROTEIN BAR 23% CIOCCOLATO",
+            "pubDate": "04/12/2026",
+            "guid": ""
+        },
+        {
+            "title": "PROTEIN BAR 23% MANGO",
+            "link": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/protein-bar-23-mango",
+            "description": "Marca: VITA GOOD",
+            "pubDate": "04/12/2026",
+            "guid": ""
+        },
+        {
+            "title": "LATTERIA VILLA PINTA IEMOLI FORMAGGIO",
+            "link": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/latteria-villa-pinta-iemoli-formaggio-0",
+            "description": "Marca: Iperal - PIU' BASSI SEMPRE",
+            "pubDate": "04/12/2026",
+            "guid": ""
+        },
+        {
+            "title": "Gelatina 218g*4",
+            "link": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/gelatina-218g4",
+            "description": "Marca: XI ZHI LANG",
+            "pubDate": "04/12/2026",
+            "guid": ""
+        },
+        {
+            "title": "Wurstel di tacchino e pollo",
+            "link": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/wurstel-di-tacchino-e-pollo",
+            "description": "Marca: Del Campo",
+            "pubDate": "04/12/2026",
+            "guid": ""
+        },
+        {
+            "title": "BARRETTA PROTEICA GUSTO CIOCCOLATO 23%",
+            "link": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/barretta-proteica-gusto-cioccolato-23",
+            "description": "Marca: NUTREND",
+            "pubDate": "04/12/2026",
+            "guid": ""
+        },
+        {
+            "title": "BARRETTA PROTEICA GUSTO CIOCCOLATO 23% PRIMIA",
+            "link": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/barretta-proteica-gusto-cioccolato-23-primia",
+            "description": "Marca: PRIMIA",
+            "pubDate": "04/12/2026",
+            "guid": ""
+        },
+        {
             "title": "BORRACCIA DI PLASTICA 500 ML",
             "link": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/borraccia-di-plastica-500-ml",
             "description": "Marca: RIFLE",
@@ -89,55 +138,6 @@
             "link": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/biscotti-frolle-saraceni-66-box",
             "description": "Marca: INGLESE GLUTENFREE",
             "pubDate": "23/11/2026",
-            "guid": ""
-        },
-        {
-            "title": "CANDYNESS MIX 450ML",
-            "link": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/candyness-mix-450ml",
-            "description": "Marca: CANDYNESS SRL",
-            "pubDate": "23/11/2026",
-            "guid": ""
-        },
-        {
-            "title": "CANDY POKE",
-            "link": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/candy-poke",
-            "description": "Marca: CANDYNESS SRL",
-            "pubDate": "23/11/2026",
-            "guid": ""
-        },
-        {
-            "title": "Salsiccia di suino",
-            "link": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/salsiccia-di-suino",
-            "description": "Marca: Salsiccia di suino",
-            "pubDate": "20/11/2026",
-            "guid": ""
-        },
-        {
-            "title": "POMODORO DATTERINO",
-            "link": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/pomodoro-datterino-0",
-            "description": "Marca: L'ORTOFRUTTICOLA F S.R.L",
-            "pubDate": "20/11/2026",
-            "guid": ""
-        },
-        {
-            "title": "Pomodorino Datterino",
-            "link": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/pomodorino-datterino",
-            "description": "Marca: l'Ortofrutticola F SRL",
-            "pubDate": "20/11/2026",
-            "guid": ""
-        },
-        {
-            "title": "INSALATA DI MARE",
-            "link": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/insalata-di-mare",
-            "description": "Marca: MAREVIVO",
-            "pubDate": "20/11/2026",
-            "guid": ""
-        },
-        {
-            "title": "GELATINA AL GUSTO DI UVA VERDE E GUSTO DI PESCA",
-            "link": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/gelatina-al-gusto-di-uva-verde-e-gusto-di-pesca",
-            "description": "Marca: YANJINPUZ",
-            "pubDate": "19/11/2026",
             "guid": ""
         }
     ]
