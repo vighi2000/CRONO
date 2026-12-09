@@ -1,6 +1,13 @@
 {
     "notifiche_italia": [
         {
+            "title": "SERENITY+ENERGIA POSITIVA - Gocce di Litio Spray",
+            "link": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/serenityenergia-positiva-gocce-di-litio-spray",
+            "description": "Marca: Biomed",
+            "pubDate": "07/12/2026",
+            "guid": ""
+        },
+        {
             "title": "VITA GOOD",
             "link": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/vita-good",
             "description": "Marca: PROTEIN BAR 23% CIOCCOLATO",
@@ -131,13 +138,6 @@
             "link": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/latteria-villa-pinta-iemoli-formaggio",
             "description": "Marca: IPERAL",
             "pubDate": "24/11/2026",
-            "guid": ""
-        },
-        {
-            "title": "BISCOTTI FROLLE-SARACENI 6+6 BOX",
-            "link": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/biscotti-frolle-saraceni-66-box",
-            "description": "Marca: INGLESE GLUTENFREE",
-            "pubDate": "23/11/2026",
             "guid": ""
         }
     ]
