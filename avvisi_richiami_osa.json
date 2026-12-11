@@ -1,6 +1,41 @@
 {
     "notifiche_italia": [
         {
+            "title": "Gelatina 218g*20 Gusto pesca",
+            "link": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/gelatina-218g20-gusto-pesca",
+            "description": "Marca: XIZHILANG",
+            "pubDate": "10/12/2026",
+            "guid": ""
+        },
+        {
+            "title": "Gelatina 218g*20 Gusto Ananas",
+            "link": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/gelatina-218g20-gusto-ananas",
+            "description": "Marca: XIZHILANG",
+            "pubDate": "10/12/2026",
+            "guid": ""
+        },
+        {
+            "title": "Gelatina 218g*20 Gusto litchy",
+            "link": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/gelatina-218g20-gusto-litchy",
+            "description": "Marca: XIZHILANG",
+            "pubDate": "10/12/2026",
+            "guid": ""
+        },
+        {
+            "title": "Gelatina 218g*20 Gusto arancia",
+            "link": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/gelatina-218g20-gusto-arancia",
+            "description": "Marca: XIZHILANG",
+            "pubDate": "10/12/2026",
+            "guid": ""
+        },
+        {
+            "title": "BEVANDA - APERITIVO ANALCOLICO",
+            "link": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/bevanda-aperitivo-analcolico",
+            "description": "Marca: Liquorificio Italia",
+            "pubDate": "10/12/2026",
+            "guid": ""
+        },
+        {
             "title": "SERENITY+ENERGIA POSITIVA - Gocce di Litio Spray",
             "link": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/serenityenergia-positiva-gocce-di-litio-spray",
             "description": "Marca: Biomed",
@@ -103,41 +138,6 @@
             "link": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/pesto-di-pistacchio",
             "description": "Marca: ESSENZA-CARBONE",
             "pubDate": "27/11/2026",
-            "guid": ""
-        },
-        {
-            "title": "Torta Sole",
-            "link": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/torta-sole",
-            "description": "Marca: Elisenda Esselunga",
-            "pubDate": "27/11/2026",
-            "guid": ""
-        },
-        {
-            "title": "Fichi secchi rinfusa da 10 kg",
-            "link": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/fichi-secchi-rinfusa-da-10-kg",
-            "description": "Marca: Stella del Sud srl",
-            "pubDate": "26/11/2026",
-            "guid": ""
-        },
-        {
-            "title": "Uova fresche da galline allevate a terra",
-            "link": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/uova-fresche-da-galline-allevate-terra-2",
-            "description": "Marca: La Quercia società cooperativa",
-            "pubDate": "25/11/2026",
-            "guid": ""
-        },
-        {
-            "title": "Salame magro 100g",
-            "link": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/salame-magro-100g",
-            "description": "Marca: Welles",
-            "pubDate": "24/11/2026",
-            "guid": ""
-        },
-        {
-            "title": "LATTERIA VILLA PINTA IEMOLI FORMAGGIO",
-            "link": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/latteria-villa-pinta-iemoli-formaggio",
-            "description": "Marca: IPERAL",
-            "pubDate": "24/11/2026",
             "guid": ""
         }
     ]
