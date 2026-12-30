@@ -1,6 +1,20 @@
 {
     "notifiche_italia": [
         {
+            "title": "Gin & Tonic 3 tubi",
+            "link": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/gin-tonic-3-tubi",
+            "description": "Marca: Regional",
+            "pubDate": "29/12/2026",
+            "guid": ""
+        },
+        {
+            "title": "Baguette",
+            "link": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/baguette",
+            "description": "Marca: ONE SRL",
+            "pubDate": "29/12/2026",
+            "guid": ""
+        },
+        {
             "title": "6 uova fresche di categoria \"A\" da galline allevate all'aperto",
             "link": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/6-uova-fresche-di-categoria-da-galline-allevate-allaperto",
             "description": "Marca: Azienda Agricola FORTUNA di Fortuna Michela",
@@ -123,20 +137,6 @@
             "title": "Sarde alla Veneziana 1kg",
             "link": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/sarde-alla-veneziana-1kg",
             "description": "Marca: Cucina Nostrana Srl Unipersonale",
-            "pubDate": "18/12/2026",
-            "guid": ""
-        },
-        {
-            "title": "Sarde alla veneziana 2kg",
-            "link": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/sarde-alla-veneziana-2kg",
-            "description": "Marca: Cucina Nostrana Srl Unipersonale",
-            "pubDate": "18/12/2026",
-            "guid": ""
-        },
-        {
-            "title": "Intaegratori alimentari vari",
-            "link": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/intaegratori-alimentari-vari",
-            "description": "Marca: Licofarma",
             "pubDate": "18/12/2026",
             "guid": ""
         }
