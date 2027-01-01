@@ -1,6 +1,13 @@
 {
     "notifiche_italia": [
         {
+            "title": "Delief Gelatina con edulcoranti 120g*60 (gusto mango)",
+            "link": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/delief-gelatina-con-edulcoranti-120g60-gusto-mango",
+            "description": "Marca: DELIEF",
+            "pubDate": "31/12/2026",
+            "guid": ""
+        },
+        {
             "title": "Gin & Tonic 3 tubi",
             "link": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/gin-tonic-3-tubi",
             "description": "Marca: Regional",
@@ -130,13 +137,6 @@
             "title": "Sarde alla veneziana 250g",
             "link": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/sarde-alla-veneziana-250g-3",
             "description": "Marca: I FRESCHISSIMI",
-            "pubDate": "18/12/2026",
-            "guid": ""
-        },
-        {
-            "title": "Sarde alla Veneziana 1kg",
-            "link": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/sarde-alla-veneziana-1kg",
-            "description": "Marca: Cucina Nostrana Srl Unipersonale",
             "pubDate": "18/12/2026",
             "guid": ""
         }
